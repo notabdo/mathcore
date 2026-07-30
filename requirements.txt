@@ -1,0 +1,16 @@
+# Core inference (ONNX backend — no PyTorch at runtime)
+numpy>=1.24
+onnxruntime>=1.16
+
+# PyTorch backend, training, and ONNX export
+torch>=2.0
+
+# One-time ONNX export: python mathcore.py --export-onnx
+onnx>=1.14
+
+# Optional HTTP API: python mathcore.py --service
+fastapi>=0.100
+uvicorn>=0.23
+
+# Download weights from Hugging Face Hub
+huggingface-hub>=0.20
